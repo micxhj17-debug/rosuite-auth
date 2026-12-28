@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoSuite Sync — Companion Service for RoSuite</title>
+  <meta name="description" content="Official OAuth 2.0 companion service for the RoSuite Chrome extension for Roblox." />
+  <style>
+    :root {
+      --bg: #09090d;
+      --surface: #12121a;
+      --surface-2: #181822;
+      --border: rgba(255, 255, 255, 0.08);
+      --accent: #e11d48;
+      --accent-soft: rgba(225, 29, 72, 0.14);
+      --text: #f4f4f6;
+      --muted: #a1a1b3;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top center, rgba(225, 29, 72, 0.16), transparent 48%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .card {
+      width: 100%;
+      max-width: 640px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #fda4af;
+      background: var(--accent-soft);
+      border: 1px solid rgba(225, 29, 72, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    p {
+      margin: 0 0 18px;
+      color: #d4d4e0;
+      line-height: 1.65;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin: 22px 0 26px;
+    }
+    .pill {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      color: #ececf4;
+    }
+    .pill span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    a.btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: #ffffff;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    a.btn:hover {
+      border-color: rgba(225, 29, 72, 0.55);
+      background: rgba(225, 29, 72, 0.12);
+    }
+    a.btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    a.btn.primary:hover {
+      background: #be123c;
+    }
+    .foot {
+      margin-top: 20px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Roblox OAuth 2.0 Companion</span>
+    <h1>RoSuite Sync</h1>
+    <p><strong>RoSuite Sync</strong> is the optional account-verification service for the <strong>RoSuite</strong> Chrome extension for Roblox. It uses Roblox OAuth 2.0 solely to verify account ownership so you can securely sync optional profile styling across devices.</p>
+
+    <div class="features">
+      <div class="pill"><strong>OAuth Verified</strong><span>No passwords or cookies ever shared</span></div>
+      <div class="pill"><strong>Profile Cosmetics</strong><span>Optional public nameplates & auras</span></div>
+      <div class="pill"><strong>Full Control</strong><span>Disable sync or revoke anytime</span></div>
+    </div>
+
+    <div class="links">
+      <a class="btn primary" href="privacy.html">Privacy Policy</a>
+      <a class="btn" href="terms.html">Terms of Service</a>
+      <a class="btn" href="mailto:rosuiteofficial@gmail.com">Contact Support</a>
+    </div>
+
+    <div class="foot">
+      Independent browser extension for Roblox. Not affiliated with or endorsed by Roblox Corporation.
+    </div>
+  </div>
+</body>
+</html>
