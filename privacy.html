@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RoSuite & RoSuite Sync</title>
+  <meta name="description" content="Privacy Policy for RoSuite Sync (Roblox OAuth 2.0 App) and the RoSuite Chrome Extension." />
+  <style>
+    :root {
+      --bg: #09090d;
+      --surface: #12121a;
+      --surface-2: #181822;
+      --border: rgba(255, 255, 255, 0.08);
+      --accent: #e11d48;
+      --accent-soft: rgba(225, 29, 72, 0.14);
+      --text: #f4f4f6;
+      --muted: #a1a1b3;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top right, rgba(225, 29, 72, 0.12), transparent 42%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 30px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #fda4af;
+      background: var(--accent-soft);
+      border: 1px solid rgba(225, 29, 72, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px;
+    }
+    section + section {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.22rem;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0 0 12px;
+      color: #d8d8e3;
+    }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: #d8d8e3;
+    }
+    li { margin-bottom: 8px; }
+    strong { color: #ffffff; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+      color: #fda4af;
+    }
+    .callout {
+      background: var(--surface-2);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      color: #e4e4ee;
+      font-size: 0.95rem;
+    }
+    a {
+      color: #fb7185;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">RoSuite & RoSuite Sync</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 28, 2026  ·  <strong>Applies to:</strong> RoSuite Sync (Roblox OAuth 2.0 Application) and the RoSuite Chrome Extension</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>1. Overview</h2>
+        <p><strong>RoSuite</strong> is a browser extension for Roblox, and <strong>RoSuite Sync</strong> is its optional Roblox OAuth 2.0 companion service hosted at <code>rosuite-sync.therosuite.workers.dev</code>. RoSuite is an independent project and is not affiliated with, endorsed by, or sponsored by Roblox Corporation.</p>
+        <div class="callout">
+          <strong>Core commitment:</strong> RoSuite never asks for your Roblox password, never reads or transmits your Roblox authentication cookies (<code>.ROBLOSECURITY</code>) to external servers, and never sells or shares user data with advertisers or data brokers.
+        </div>
+      </section>
+
+      <section>
+        <h2>2. Information Collected via RoSuite Sync (Roblox OAuth 2.0)</h2>
+        <p>When you choose to verify your account with <strong>RoSuite Sync</strong> using Roblox OAuth 2.0, we collect only the minimum information required to confirm account ownership and sync your optional profile customization:</p>
+        <ul>
+          <li><strong>Basic Roblox Account Identity:</strong> Your public Roblox User ID, username, and display name provided by Roblox OAuth 2.0, used strictly to verify that you own the Roblox account whose RoSuite profile style you are updating.</li>
+          <li><strong>Public Profile Cosmetic Settings:</strong> Only if you enable Cloud Sync and Profile Sharing in RoSuite Settings, we store your chosen RoSuite cosmetic styling (such as nameplate style, accent colors, avatar aura, badge icon/label, and banner tint) associated with your Roblox User ID so other RoSuite users viewing your Roblox profile can see it.</li>
+          <li><strong>Sync Session Token:</strong> A RoSuite-issued verification token stored locally in your browser's <code>chrome.storage.local</code> and bound to your verified Roblox User ID. If you switch Roblox accounts, the token is automatically cleared.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Information Stored Locally on Your Device</h2>
+        <p>Most RoSuite features operate entirely locally in your browser using Chrome's <code>storage</code> API (<code>chrome.storage.local</code>) and are never uploaded to RoSuite servers. This includes:</p>
+        <ul>
+          <li>Site theme, accent color, layout, and visual polish preferences.</li>
+          <li>Saved avatar outfits, 3D Sandbox builds, and budget settings.</li>
+          <li>Pinned chats, Favorites deck ordering, friend notes, and notification preferences.</li>
+          <li>Local playtime tracking, session history, and Robux spending/budget views calculated directly in your browser.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Third-Party Services & Public Web Requests</h2>
+        <p>To provide its features, the RoSuite extension communicates directly from your browser with:</p>
+        <ul>
+          <li><strong>Official Roblox Web APIs:</strong> Used to display your friends, presence, avatar, inventory, catalog items, games, and economy statistics using your existing signed-in Roblox browser session.</li>
+          <li><strong>Public Game Code & Item Value Sources:</strong> Public guide websites (such as Pro Game Guides, Beebom, Destructoid, Try Hard Guides, Pocket Tactics, and PCGamesN) and Rolimon's public API are queried to find active redeemable game codes and item values. No personal or Roblox account data is sent to these sites.</li>
+          <li><strong>Cloudflare Workers:</strong> RoSuite Sync runs on Cloudflare's infrastructure to process OAuth verification and serve public RoSuite profile cosmetics and optional anonymous code-vote counts.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. How We Use Information</h2>
+        <p>We use the limited data described above solely to:</p>
+        <ul>
+          <li>Verify Roblox account ownership before saving or updating public RoSuite profile cosmetics.</li>
+          <li>Display synced RoSuite profile cosmetics to other RoSuite users when Profile Sharing is enabled.</li>
+          <li>Maintain service security, prevent abuse, and keep RoSuite Sync reliable.</li>
+        </ul>
+        <p>We do <strong>not</strong> sell, rent, or trade user data, and we do <strong>not</strong> use user data for behavioral advertising or cross-site tracking.</p>
+      </section>
+
+      <section>
+        <h2>6. Your Controls, Data Retention & Deletion</h2>
+        <p>You remain in full control of your data at all times:</p>
+        <ul>
+          <li><strong>Turn Off Sync Anytime:</strong> Disable <em>Cloud Sync</em> or <em>Profile Sharing</em> in RoSuite Settings to keep all settings strictly local to your device.</li>
+          <li><strong>Revoke Roblox OAuth Access:</strong> You may revoke <strong>RoSuite Sync</strong> at any time from your Roblox Account Settings under <em>Authorized Apps</em>.</li>
+          <li><strong>Delete Local Data:</strong> Uninstalling the RoSuite Chrome extension permanently deletes all locally stored extension data from Chrome.</li>
+          <li><strong>Request Cloud Data Deletion:</strong> Synced cosmetic records are retained only while you use RoSuite Sync. To request permanent deletion of your Roblox User ID and synced profile record from RoSuite Sync, email <a href="mailto:rosuiteofficial@gmail.com">rosuiteofficial@gmail.com</a> with your Roblox username or User ID, and we will remove it promptly.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Children's Privacy</h2>
+        <p>RoSuite Sync does not knowingly collect personal contact information (such as email addresses, real names, phone numbers, or physical addresses) from users of any age. Only the minimal public Roblox account identifier provided via Roblox OAuth 2.0 is processed to authenticate optional profile cosmetics. Parents, guardians, or users may contact us at any time to request immediate removal of any synced cosmetic record.</p>
+      </section>
+
+      <section>
+        <h2>8. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy as RoSuite evolves. Any updates will be posted on this page with an updated effective date at the top.</p>
+      </section>
+
+      <section>
+        <h2>9. Contact</h2>
+        <p>If you have questions about this Privacy Policy or would like to request data deletion, contact the RoSuite developer at <a href="mailto:rosuiteofficial@gmail.com">rosuiteofficial@gmail.com</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 RoSuite. Independent browser extension for Roblox.
+    </footer>
+  </div>
+</body>
+</html>
